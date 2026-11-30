@@ -33,6 +33,9 @@ programs.equibop = {
     } // lib.genAttrs
     # Plugins that are simple enables
     [
+        "BetterMutualServers"
+        "BetterSearch"
+
         "BetterBackreading"
         "DirectFileDownload"
         "EquiTweaks"
