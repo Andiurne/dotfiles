@@ -11,10 +11,10 @@
         "nightwatch75/file-search"
         "mellotanica/launcher-pass"
         "h465855hgg/lyrics"
-        "avivbintangaringga/nix-monitor"
         "weinguyen/shell-command"
         "cleboost/ssh-launcher"
         "nightwatch75/todo"
+        "liamwh/emoji-picker"
     ];
     source = [
         {

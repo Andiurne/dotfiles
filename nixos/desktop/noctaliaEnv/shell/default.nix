@@ -33,6 +33,9 @@
 
             #/*
             programs.fish.shellInit = ''
+            # Fix theme making infinite list
+            # that eventually bricks booting
+            set -e FZF_DEFAULT_OPTS
             source ${config.home.homeDirectory}/.config/fzf/themes/noctalia.fish
             '';
             #*/
