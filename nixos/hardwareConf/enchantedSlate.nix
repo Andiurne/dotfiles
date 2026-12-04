@@ -14,6 +14,16 @@
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
   };
 
+  # Printing
+  services.printing.enable = true;
+  services.printing.drivers = with pkgs; [
+    canon-cups-ufr2
+    gutenprint
+    cups-filters
+    cnijfilter2
+    cups-bjnp
+    ];
+
   #/*
   # Disable NVIDIA GPU
   services.udev.extraRules = ''

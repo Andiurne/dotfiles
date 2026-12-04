@@ -13,9 +13,6 @@
 
 
     services = {
-    # CUPS Printing
-    printing.enable = true;
-
 
     # gvfs for yazi usb handling
     gvfs.enable = true;

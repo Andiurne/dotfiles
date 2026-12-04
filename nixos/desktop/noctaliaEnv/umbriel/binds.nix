@@ -75,7 +75,7 @@ in {
     "Mod+Ctrl+V" = "spawn pwvucontrol";
 
     "Mod+Ctrl+A" = spawnTermCmd "ani-cli";
-    "Super+Alt+A" = spawnTermCmd "ani-cli -C";
+    "Super+Alt+A" = spawnTermCmd "ani-cli -c";
 
     # Screencap
     "Mod+R" = spawnShellPass "screenrec-toggle";
