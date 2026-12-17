@@ -19,7 +19,7 @@ window_rule = [
    {
        match.app_id = "equibop|youtube-music";
        blur = true;
-       blur_optimized = true;
+       #blur_optimized = true;
        default_workspace = 1;
    }
    {
@@ -34,7 +34,7 @@ window_rule = [
       match.app_id = "kitty";
       default_scrolling_extent = 1. / 3.;
       blur = true;
-      blur_optimized = true;
+      #blur_optimized = true;
    }
 ];
 layer_rule = [

@@ -2,9 +2,7 @@
   description = "NixOS config";
 
   inputs = {
-    flake-parts.url = "github:hercules-ci/flake-parts";
-
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/26.11";
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
     grub2-themes.url = "github:vinceliuice/grub2-themes";
 
@@ -13,13 +11,12 @@
     noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
     umbriel.url = "git+https://github.com/noctalia-dev/umbriel";
 
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     nixvim.url = "github:nix-community/nixvim";
 
     andiurne.url = "github:Andiurne/nix-modules";
 
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     steam-presence = {

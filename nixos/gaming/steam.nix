@@ -1,12 +1,9 @@
 {pkgs, config, inputs, lib, ...}:{
 imports = [
   inputs.steam-presence.nixosModules.steam-presence
-  ./lutris.nix
+  #./lutris.nix
   ];
 
-nixpkgs.overlays = [
-  inputs.millennium.overlays.default
-];
 environment.systemPackages = with pkgs; [steam-run protonplus];
 
 # Supposed to fix Steam being fucky
@@ -18,7 +15,7 @@ hardware.graphics = {
 
 programs.steam = {
   enable = true;
-  package = pkgs.millennium-steam;
+  package = pkgs.steamWithMillennium;
   extraPackages = with pkgs; [ king-halo-xcur-default ];
   remotePlay.openFirewall = false;
   dedicatedServer.openFirewall = false;

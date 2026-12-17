@@ -26,7 +26,12 @@ users.users.andiurne = {
 
     # Office Utilities
     pandoc # Document conversion (md -> pdf)
-    texliveFull # LaTeX
+    (texliveFull.withPackages (
+      ps: with ps; [
+        memoir
+        setspace
+      ]
+    )) # LaTeX
     doxx # .docx opener
   ];
 

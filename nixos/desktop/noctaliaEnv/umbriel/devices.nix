@@ -16,7 +16,7 @@
         mouse = {
             natural_scroll = false;
             sensitivity = 0.0;
-            scroll_wheel_step = 60;
+            #scroll_wheel_step = 60;
         };
 
         cursor = {
@@ -28,7 +28,7 @@
         };
 
         focus = {
-            follows_mouse = true;
+            follows_mouse = "always";
         };
 
         device = [
